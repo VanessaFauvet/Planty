@@ -1,5 +1,7 @@
 # Planty – Site vitrine d'une marque de boissons énergisantes
 
+![Aperçu du site Planty](screenshot.png)
+
 ## Présentation du projet
 
 Projet réalisé dans le cadre de la formation Développeur WordPress chez OpenClassrooms.
