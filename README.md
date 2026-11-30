@@ -1,0 +1,50 @@
+# Planty – Site vitrine d'une marque de boissons énergisantes
+
+## Présentation du projet
+
+Projet réalisé dans le cadre de la formation Développeur WordPress chez OpenClassrooms.
+
+L'objectif était de développer et de personnaliser le site WordPress d'une jeune marque de boissons énergisantes, à partir de maquettes graphiques.
+
+Ce projet repose sur la personnalisation d'un thème enfant WordPress en utilisant HTML, CSS et PHP, ainsi que les mécanismes natifs de WordPress.
+
+## Fonctionnalités développées
+
+- Personnalisation d'un thème enfant WordPress.
+- Intégration de maquettes graphiques.
+- Personnalisation des templates avec HTML et CSS.
+- Adaptation des fonctionnalités du thème avec PHP.
+- Utilisation des hooks et filtres WordPress.
+- Versionnement du projet avec Git et GitHub.
+
+## Technologies et outils utilisés
+
+- WordPress
+- PHP
+- HTML5
+- CSS3
+- Visual Studio Code
+- Git et GitHub
+
+## Compétences mobilisées
+
+- Personnalisation de thèmes WordPress.
+- Création et utilisation d'un thème enfant.
+- Intégration de maquettes graphiques.
+- Utilisation des hooks et filtres WordPress.
+- Adaptation du code aux besoins spécifiques d'un projet.
+- Organisation et maintenance du code source.
+- Versionnement du code source.
+
+## Installation
+
+1. Installer WordPress dans un environnement local.
+2. Cloner ou télécharger ce dépôt.
+3. Installer le thème parent et le thème enfant dans `wp-content/themes/`.
+4. Activer le thème enfant depuis l'administration WordPress.
+5. Installer et configurer les extensions nécessaires au projet.
+6. Ajouter les contenus et les médias nécessaires au fonctionnement du site.
+
+## Démonstration
+
+Le code source du projet est disponible dans ce dépôt.
