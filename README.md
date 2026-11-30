@@ -42,10 +42,12 @@ Ce projet repose sur la personnalisation d'un thème enfant WordPress en utilisa
 
 1. Installer WordPress dans un environnement local.
 2. Cloner ou télécharger ce dépôt.
-3. Installer le thème parent et le thème enfant dans `wp-content/themes/`.
-4. Activer le thème enfant depuis l'administration WordPress.
-5. Installer et configurer les extensions nécessaires au projet.
-6. Ajouter les contenus et les médias nécessaires au fonctionnement du site.
+3. Placer les thèmes `intentionally-blank` et `planty-child` dans `wp-content/themes/`.
+4. Activer le thème enfant Planty depuis l'administration WordPress.
+5. Installer et configurer les extensions nécessaires.
+6. Recréer les contenus, les formulaires et les médias nécessaires au fonctionnement du site.
+
+Le projet repose sur la personnalisation du thème parent Intentionally Blank via un thème enfant.
 
 ## Démonstration
 
